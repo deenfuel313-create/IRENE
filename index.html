@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>730 Days — Happy Anniversary, Irene</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Inter:wght@100;200;300;400;500;600&family=Playfair+Display:ital,wght=0,400;1,600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <!-- Dynamic 3D Space Background Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <main id="luxury-container">
+
+        <!-- Immersive Hero Entrance -->
+        <header class="hero-editorial">
+            <video autoplay loop muted playsinline class="hero-video-bg">
+                <source src="./images/bg-video.mp4" type="video/mp4">
+            </video>
+            <canvas id="romance-canvas"></canvas>
+            
+            <div class="hero-glass-plate">
+                <span class="gold-accent-tag">HAPPY ANNIVERSARY</span>
+                <h1 class="editorial-title">I LOVE YOU,<br>IRENE</h1>
+                <p class="editorial-monologue">Welcome to our elite digital archive. 730 days of unmatched loyalty, midnight whispers, and a love that completely conquered the distance.</p>
+                <div class="luxury-scroll-indicator">
+                    <span class="line"></span>
+                    <span class="txt">Scroll Through Our Story</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic Exhibition Gallery Grid -->
+        <section class="editorial-timeline">
+
+            <!-- Card 01 — meet.jpg -->
+            <div class="showcase-row left-align">
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/meet.jpg" alt="Where Fate Began"></div>
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 01</span>
+                    <h2 class="moment-title">Where Fate Began</h2>
+                    <p class="moment-desc">A simple digital notification that quietly evolved into the absolute anchor of my world. One single glance from you, and my entire universe shifted coordinate paths forever.</p>
+                </div>
+            </div>
+
+            <!-- Card 02 — call.jpg -->
+            <div class="showcase-row right-align">
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 02</span>
+                    <h2 class="moment-title">The Anchor of My Days</h2>
+                    <p class="moment-desc">Your smile lighting up my glass screen makes thousands of long miles vanish into absolute nothingness. It remains my absolute favorite view in the entire universe.</p>
+                </div>
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/call.jpg" alt="The Call"></div>
+            </div>
+
+            <!-- Card 03 — chat.jpg -->
+            <div class="showcase-row left-align">
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/chat.jpg" alt="Screen to Heart"></div>
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 03</span>
+                    <h2 class="moment-title">Unspoken Comfort</h2>
+                    <p class="moment-desc">Even in the quiet, muted moments of our late-night connection, your presence fills my room entirely. We have never needed words to feel beautifully and completely linked.</p>
+                </div>
+            </div>
+
+            <!-- INTERACTIVE LETTER I: INSERTED DIRECTLY BETWEEN THE PICTURES -->
+            <div class="embedded-letter-zone">
+                <div class="envelope-card" onclick="openLetter('letter1')">
+                    <div class="wax-seal">Ⅰ</div>
+                    <h3>Open: The Midnight Note</h3>
+                    <p>Click to break seal & read message</p>
+                </div>
+            </div>
+
+            <!-- Card 04 — drunk.jpg -->
+            <div class="showcase-row right-align">
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 04</span>
+                    <h2 class="moment-title">Sparkle & Grace</h2>
+                    <p class="moment-desc">Radiant, bold, and absolutely mesmerizing. You bring a beautiful, glittering, cinematic light into my routine life that nothing else could ever hope to match.</p>
+                </div>
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/drunk.jpg" alt="Sparkle and Grace"></div>
+            </div>
+
+            <!-- Card 05 — fight.jpg -->
+            <div class="showcase-row left-align">
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/fight.jpg" alt="Our Playful Spark"></div>
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 05</span>
+                    <h2 class="moment-title">Our Playful Spark</h2>
+                    <p class="moment-desc">Through every little sudden mood, quick tease, and playful challenge, you keep my heart racing. I am deeply in love with every single side of your gorgeous personality.</p>
+                </div>
+            </div>
+
+            <!-- Card 06 — forever.jpg -->
+            <div class="showcase-row right-align">
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 06</span>
+                    <h2 class="moment-title">Deep Reflections</h2>
+                    <p class="moment-desc">In your quiet thoughts and soft glances, I find a beautiful sanctuary. Looking deep into your eyes is like looking safely at the rest of my mapped future.</p>
+                </div>
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/forever.jpg" alt="Deep Reflections"></div>
+            </div>
+
+            <!-- INTERACTIVE LETTER II: INSERTED DIRECTLY BETWEEN THE PICTURES -->
+            <div class="embedded-letter-zone">
+                <div class="envelope-card" onclick="openLetter('letter2')">
+                    <div class="wax-seal">Ⅱ</div>
+                    <h3>Open: The Distance Promise</h3>
+                    <p>Click to break seal & read message</p>
+                </div>
+            </div>
+
+            <!-- Card 07 — funny.jpg -->
+            <div class="showcase-row left-align">
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/funny.jpg" alt="The Sound of Your Laugh"></div>
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 07</span>
+                    <h2 class="moment-title">The Sound of Your Laugh</h2>
+                    <p class="moment-desc">That beautiful, completely candid laugh of yours is the finest melody I have ever heard. It realigns my world and fixes absolutely everything, every single time.</p>
+                </div>
+            </div>
+
+            <!-- Card 08 — laugh.jpg -->
+            <div class="showcase-row right-align">
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 08</span>
+                    <h2 class="moment-title">Effortless Elegance</h2>
+                    <p class="moment-desc">You hold a naturally captivating grace that commands absolute awe without even trying. Proud is a massive understatement when it comes to being yours.</p>
+                </div>
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/laugh.jpg" alt="Effortless Elegance"></div>
+            </div>
+
+            <!-- Card 09 — longcall.jpg -->
+            <div class="showcase-row left-align">
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/longcall.jpg" alt="Midnight Whispers"></div>
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 09</span>
+                    <h2 class="moment-title">Midnight Whispers</h2>
+                    <p class="moment-desc">Falling asleep with you on the line, feeling your soft breathing from across the globe. Distance is absolutely nothing when two souls are pinned together by design.</p>
+                </div>
+            </div>
+
+            <!-- INTERACTIVE LETTER III: INSERTED DIRECTLY BETWEEN THE PICTURES -->
+            <div class="embedded-letter-zone">
+                <div class="envelope-card" onclick="openLetter('letter3')">
+                    <div class="wax-seal">Ⅲ</div>
+                    <h3>Open: Our Infinite Future</h3>
+                    <p>Click to break seal & read message</p>
+                </div>
+            </div>
+
+            <!-- Card 10 — night.jpg -->
+            <div class="showcase-row right-align">
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 10</span>
+                    <h2 class="moment-title">Peaceful Serenity</h2>
+                    <p class="moment-desc">Watching you rest peacefully is the most precious reminder of what I survive to protect. My heart guards your spirit safely through every shifting timezone.</p>
+                </div>
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/night.jpg" alt="Peaceful Serenity"></div>
+            </div>
+
+            <!-- Card 11 — special.jpg -->
+            <div class="showcase-row left-align">
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/special.jpg" alt="Pure Magic"></div>
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 11</span>
+                    <h2 class="moment-title">Pure Magic</h2>
+                    <p class="moment-desc">This specific close-up smile is absolute, unfiltered magic. It contains all the natural warmth, joy, and breathtaking beauty of the universe, captured perfectly.</p>
+                </div>
+            </div>
+
+            <!-- Card 12 — surprise.jpg -->
+            <div class="showcase-row right-align">
+                <div class="narrative-block">
+                    <span class="moment-index">EXHIBIT 12</span>
+                    <h2 class="moment-title">To Forever & Beyond</h2>
+                    <p class="moment-desc">Two full incredible years of shared dreams, unmatched laughter, and unbreakable devotion. Happy second anniversary, my love. Our finest chapters are waiting ahead.</p>
+                </div>
+                <div class="image-frame-lux"><div class="glow-overlay"></div><img src="images/surprise.jpg" alt="To Forever"></div>
+            </div>
+        </section>
+
+        <!-- THE HEAVY FINALE NOTE -->
+        <section class="anniversary-vault">
+            <div class="vault-header">
+                <span class="gold-accent-tag">The Infinite Bond</span>
+                <h2 class="vault-title">Happy Anniversary, Irene Dulay Mangmang</h2>
+                <div class="heavy-letter-box">
+                    <p class="heavy-paragraph">To my absolute everything, today marks 730 days since our worlds merged across boundaries. This isn't just an anniversary; it's a testament to a connection that defied every rule of physical space. People look at long distance and see sacrifice, but when I look at you, Irene, I only see my destiny. You have been my comfort on the darkest nights, my loudest laugh on the brightest days, and the beautiful future I dream about every single time I close my eyes.</p>
+                    <p class="heavy-paragraph">Thank you for every Snapchat notification that turned into a lifetime memory, for every hour spent listening to my voice, and for loving me with a depth that makes the miles completely irrelevant. You are my forever, my soulmate, and my ultimate anchor. Happy Second Anniversary, Irene Dulay Mangmang.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="luxury-footer">
+            <p class="footer-signature">Designed for Irene • Two-Year Anniversary Exhibition</p>
+        </footer>
+
+    </main>
+
+    <!-- INTERACTIVE FLOATING POPUP MODAL -->
+    <div id="letter-modal" class="modal-overlay" onclick="closeLetter()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-modal-btn" onclick="closeLetter()">&times;</span>
+            <div id="modal-letter-body"></div>
+        </div>
+    </div>
+
+    <!-- Letter Text Bank Storage -->
+    <div id="text-storage" style="display: none;">
+        <div id="data-letter1">
+            <span class="modal-letter-tag">Letter I — The Midnight Note</span>
+            <h2 class="modal-letter-title">To the One Who Rules My Nights</h2>
+            <p class="modal-letter-p">Every single night when the world goes quiet, my thoughts always drift straight to you, Irene. Falling asleep with your voice whispering into my ear through a long call has become my sacred ritual. Distance tries to tell us we are apart, but feeling the rhythm of your breathing across the line makes me realize our souls are pinned tightly together. You are my last thought before I sleep and my absolute first thought when I open my eyes to the morning sun. I love you beyond words.</p>
+        </div>
+        <div id="data-letter2">
+            <span class="modal-letter-tag">Letter II — The Distance Promise</span>
+            <h2 class="modal-letter-title">The Oath Across the Miles</h2>
+            <p class="modal-letter-p">I want to promise you something today, on our second anniversary. No matter how many miles lie between us, or how difficult the timezones get, my heart will never wander. It belongs entirely to you, Irene. This distance is temporary, but the empire of love we are building together is completely permanent. Every challenge we face right now is just a small setup for the day we never have to say goodbye or hang up a call ever again. Hold on to me, because I am never letting go.</p>
+        </div>
+        <div id="data-letter3">
+            <span class="modal-letter-tag">Letter III — Our Infinite Future</span>
+            <h2 class="modal-letter-title">To Forever & Every Chapter After</h2>
+            <p class="modal-letter-p">Look at how far we've come over these 730 beautiful days. We turned simple Snapchat messages into an unbreakable bond of loyalty, laughter, and pure devotion. Two full years down is just the beautiful preface to our book. I cannot wait for the day when I can wake up next to you, look at that gorgeous smile in person, and hold your hand without a screen in between us. Happy second anniversary, Irene. Our finest, most magnificent chapters are yet to arrive.</p>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
